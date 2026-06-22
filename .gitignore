@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+*.local
+
+# Local source copy; the deployed video is under public/media.
+AIGC实验短片｜祷针.mp4
